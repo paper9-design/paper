@@ -1,8 +1,0 @@
-{'grouping': 'near duplicates grouped', 'groups': 249907, 'model': 'RF', 'features': 'E', 'AUC': 0.6422327123166671, 'TPR@1%FPR': np.float64(0.057838499184339316), 'TPR@5%FPR': np.float64(0.16387438825448614)}
-{'grouping': 'near duplicates grouped', 'groups': 249907, 'model': 'RF', 'features': 'E+S', 'AUC': 0.863353109449814, 'TPR@1%FPR': np.float64(0.3482463295269168), 'TPR@5%FPR': np.float64(0.5207748776508972)}
-{'grouping': 'near duplicates grouped', 'groups': 249907, 'model': 'XGBoost', 'features': 'E', 'AUC': 0.7244540776009315, 'TPR@1%FPR': np.float64(0.06234094616639478), 'TPR@5%FPR': np.float64(0.27328711256117455)}
-{'grouping': 'near duplicates grouped', 'groups': 249907, 'model': 'XGBoost', 'features': 'E+S', 'AUC': 0.8216427363498395, 'TPR@1%FPR': np.float64(0.159510603588907), 'TPR@5%FPR': np.float64(0.42510603588907014)}
-{'grouping': 'same raw size grouped', 'groups': 14193, 'model': 'RF', 'features': 'E', 'AUC': 0.6268555892346092, 'TPR@1%FPR': np.float64(0.055538336052202285), 'TPR@5%FPR': np.float64(0.15401305057096248)}
-{'grouping': 'same raw size grouped', 'groups': 14193, 'model': 'RF', 'features': 'E+S', 'AUC': 0.7654289620760579, 'TPR@1%FPR': np.float64(0.13005709624796086), 'TPR@5%FPR': np.float64(0.33956769983686785)}
-{'grouping': 'same raw size grouped', 'groups': 14193, 'model': 'XGBoost', 'features': 'E', 'AUC': 0.7053190045181199, 'TPR@1%FPR': np.float64(0.08525285481239804), 'TPR@5%FPR': np.float64(0.2541190864600326)}
-{'grouping': 'same raw size grouped', 'groups': 14193, 'model': 'XGBoost', 'features': 'E+S', 'AUC': 0.783719464575068, 'TPR@1%FPR': np.float64(0.11959216965742252), 'TPR@5%FPR': np.float64(0.36481239804241433)}

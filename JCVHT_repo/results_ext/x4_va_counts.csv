@@ -1,3 +1,0 @@
-va_gt_page,benign,malicious
-VA = 0x1000,1295,13502
-VA > 0x1000,36,2772
