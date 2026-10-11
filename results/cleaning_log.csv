@@ -1,0 +1,9 @@
+step,count
+records in the original dataset,43293
+exact duplicate rows removed,24
+files with conflicting labels removed,5
+extra section rows removed (one record per file),120
+files after cleaning,43139
+  of which malicious,41444
+  of which benign,1695
+  with empty raw section (size_of_data == 0),219
