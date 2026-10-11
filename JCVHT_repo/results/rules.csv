@@ -1,0 +1,7 @@
+,TPR %,FPR %
+entropy >= 7.0,18.9,0.98
+entropy >= 7.2,16.8,0.68
+entropy >= 7.5,12.96,0.3
+empty raw section,0.79,0.0
+virtual/raw > 2,1.39,0.08
+entropy >= 7.2 OR empty raw,17.59,0.68

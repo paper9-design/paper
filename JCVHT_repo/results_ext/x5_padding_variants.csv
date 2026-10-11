@@ -1,0 +1,85 @@
+data,features,scenario,detected,evaded,evasion,TPR after
+PE Section Headers,E,"A: vsize fixed, H(r)=0.0",3928,2503,0.6372199592668024,0.0875629839007005
+PE Section Headers,E,"A: vsize fixed, H(r)=6.0",3928,3799,0.9671588594704684,0.007926754332063414
+PE Section Headers,E,"A: vsize fixed, H(r)=6.25",3928,3799,0.9671588594704684,0.007926754332063414
+PE Section Headers,E,"A: vsize fixed, H(r)=6.5",3928,3551,0.9040224032586558,0.023165785916185327
+PE Section Headers,E,"A: vsize fixed, best H(r)",3928,3799,0.9671588594704684,0.007926754332063414
+PE Section Headers,E,"A: vsize grow, H(r)=0.0",3928,2503,0.6372199592668024,0.0875629839007005
+PE Section Headers,E,"A: vsize grow, H(r)=6.0",3928,3799,0.9671588594704684,0.007926754332063414
+PE Section Headers,E,"A: vsize grow, H(r)=6.25",3928,3799,0.9671588594704684,0.007926754332063414
+PE Section Headers,E,"A: vsize grow, H(r)=6.5",3928,3551,0.9040224032586558,0.023165785916185327
+PE Section Headers,E,"A: vsize grow, best H(r)",3928,3799,0.9671588594704684,0.007926754332063414
+PE Section Headers,E,"B: grow within slack, H(r)=0.0",3928,10,0.0025458248472505093,0.24075211994592602
+PE Section Headers,E,"B: grow within slack, H(r)=6.0",3928,98,0.02494908350305499,0.23534472164188275
+PE Section Headers,E,"B: grow within slack, H(r)=6.25",3928,108,0.0274949083503055,0.23473024456187785
+PE Section Headers,E,"B: grow within slack, H(r)=6.5",3928,112,0.028513238289205704,0.23448445372987586
+PE Section Headers,E,"B: grow within slack, best H(r)",3928,123,0.03131364562118126,0.23380852894187046
+PE Section Headers,E,"C: fixed below anomaly rule, H(r)=0.0",3928,112,0.028513238289205704,0.23448445372987586
+PE Section Headers,E,"C: fixed below anomaly rule, H(r)=6.0",3928,133,0.033859470468431775,0.23319405186186556
+PE Section Headers,E,"C: fixed below anomaly rule, H(r)=6.25",3928,139,0.03538696537678208,0.2328253656138626
+PE Section Headers,E,"C: fixed below anomaly rule, H(r)=6.5",3928,145,0.036914460285132386,0.23245667936585965
+PE Section Headers,E,"C: fixed below anomaly rule, best H(r)",3928,266,0.06771894093686355,0.22502150669780016
+PE Section Headers,E,"slack: share of detected with slack>0, median slack/raw",3928,3793,0.9656313645621182,0.0029593269609775323
+PE Section Headers,E+S,"A: vsize fixed, H(r)=0.0",5762,5272,0.9149600833044081,0.030109376920240873
+PE Section Headers,E+S,"A: vsize fixed, H(r)=6.0",5762,4245,0.7367233599444637,0.09321617303674573
+PE Section Headers,E+S,"A: vsize fixed, H(r)=6.25",5762,4194,0.7278722665741062,0.0963500061447708
+PE Section Headers,E+S,"A: vsize fixed, H(r)=6.5",5762,3771,0.6544602568552585,0.12234238662897874
+PE Section Headers,E+S,"A: vsize fixed, best H(r)",5762,5535,0.960603956959389,0.013948629716111589
+PE Section Headers,E+S,"A: vsize grow, H(r)=0.0",5762,2975,0.5163137799375217,0.17125476219737004
+PE Section Headers,E+S,"A: vsize grow, H(r)=6.0",5762,5617,0.9748351266921208,0.008909917660071279
+PE Section Headers,E+S,"A: vsize grow, H(r)=6.25",5762,5606,0.9729260673377299,0.009585842448076688
+PE Section Headers,E+S,"A: vsize grow, H(r)=6.5",5762,5472,0.9496702533842416,0.017819835320142557
+PE Section Headers,E+S,"A: vsize grow, best H(r)",5762,5632,0.9774383894481083,0.007988202040063905
+PE Section Headers,E+S,"B: grow within slack, H(r)=0.0",5762,298,0.05171815341895175,0.335750276514686
+PE Section Headers,E+S,"B: grow within slack, H(r)=6.0",5762,81,0.014057618882332524,0.3490844291507927
+PE Section Headers,E+S,"B: grow within slack, H(r)=6.25",5762,90,0.015619576535925026,0.3485313997787883
+PE Section Headers,E+S,"B: grow within slack, H(r)=6.5",5762,96,0.016660881638320028,0.3481627135307853
+PE Section Headers,E+S,"B: grow within slack, best H(r)",5762,337,0.05848663658451926,0.33335381590266683
+PE Section Headers,E+S,"C: fixed below anomaly rule, H(r)=0.0",5762,1291,0.22405414786532454,0.2747327024701979
+PE Section Headers,E+S,"C: fixed below anomaly rule, H(r)=6.0",5762,1207,0.20947587643179452,0.27989430994223913
+PE Section Headers,E+S,"C: fixed below anomaly rule, H(r)=6.25",5762,1204,0.208955223880597,0.28007865306624063
+PE Section Headers,E+S,"C: fixed below anomaly rule, H(r)=6.5",5762,1201,0.20843457132939952,0.2802629961902421
+PE Section Headers,E+S,"C: fixed below anomaly rule, best H(r)",5762,1352,0.23464074973967372,0.27098439228216786
+PE Section Headers,E+S,"slack: share of detected with slack>0, median slack/raw",5762,5629,0.9769177368969107,0.004102724445646295
+EMBER temporal,E,"A: vsize fixed, H(r)=0.0",19657,19657,1.0,0.0
+EMBER temporal,E,"A: vsize fixed, H(r)=6.0",19657,0,0.0,0.19657
+EMBER temporal,E,"A: vsize fixed, H(r)=6.25",19657,0,0.0,0.19657
+EMBER temporal,E,"A: vsize fixed, H(r)=6.5",19657,18873,0.9601159892150379,0.00784
+EMBER temporal,E,"A: vsize fixed, best H(r)",19657,19657,1.0,0.0
+EMBER temporal,E,"A: vsize grow, H(r)=0.0",19657,19657,1.0,0.0
+EMBER temporal,E,"A: vsize grow, H(r)=6.0",19657,0,0.0,0.19657
+EMBER temporal,E,"A: vsize grow, H(r)=6.25",19657,0,0.0,0.19657
+EMBER temporal,E,"A: vsize grow, H(r)=6.5",19657,18873,0.9601159892150379,0.00784
+EMBER temporal,E,"A: vsize grow, best H(r)",19657,19657,1.0,0.0
+EMBER temporal,E,"B: grow within slack, H(r)=0.0",19657,95,0.004832883959912499,0.19562
+EMBER temporal,E,"B: grow within slack, H(r)=6.0",19657,0,0.0,0.19657
+EMBER temporal,E,"B: grow within slack, H(r)=6.25",19657,0,0.0,0.19657
+EMBER temporal,E,"B: grow within slack, H(r)=6.5",19657,0,0.0,0.19657
+EMBER temporal,E,"B: grow within slack, best H(r)",19657,95,0.004832883959912499,0.19562
+EMBER temporal,E,"C: fixed below anomaly rule, H(r)=0.0",19657,19045,0.9688660528056163,0.00612
+EMBER temporal,E,"C: fixed below anomaly rule, H(r)=6.0",19657,0,0.0,0.19657
+EMBER temporal,E,"C: fixed below anomaly rule, H(r)=6.25",19657,0,0.0,0.19657
+EMBER temporal,E,"C: fixed below anomaly rule, H(r)=6.5",19657,9,0.0004578521646232894,0.19648
+EMBER temporal,E,"C: fixed below anomaly rule, best H(r)",19657,19045,0.9688660528056163,0.00612
+EMBER temporal,E,"slack: share of detected with slack>0, median slack/raw",19657,729,0.03708602533448644,0.0
+EMBER temporal,E+S,"A: vsize fixed, H(r)=0.0",30352,29550,0.9735767000527148,0.00802
+EMBER temporal,E+S,"A: vsize fixed, H(r)=6.0",30352,7321,0.2412032156035846,0.23031
+EMBER temporal,E+S,"A: vsize fixed, H(r)=6.25",30352,9387,0.30927121771217714,0.20965
+EMBER temporal,E+S,"A: vsize fixed, H(r)=6.5",30352,9370,0.308711122825514,0.20982
+EMBER temporal,E+S,"A: vsize fixed, best H(r)",30352,29550,0.9735767000527148,0.00802
+EMBER temporal,E+S,"A: vsize grow, H(r)=0.0",30352,29550,0.9735767000527148,0.00802
+EMBER temporal,E+S,"A: vsize grow, H(r)=6.0",30352,29087,0.9583223510806537,0.01265
+EMBER temporal,E+S,"A: vsize grow, H(r)=6.25",30352,27417,0.9033012651555087,0.02935
+EMBER temporal,E+S,"A: vsize grow, H(r)=6.5",30352,27322,0.9001713231418028,0.0303
+EMBER temporal,E+S,"A: vsize grow, best H(r)",30352,29550,0.9735767000527148,0.00802
+EMBER temporal,E+S,"B: grow within slack, H(r)=0.0",30352,5016,0.16526093832366895,0.25336
+EMBER temporal,E+S,"B: grow within slack, H(r)=6.0",30352,4759,0.15679362150764364,0.25593
+EMBER temporal,E+S,"B: grow within slack, H(r)=6.25",30352,4693,0.15461913547706907,0.25659
+EMBER temporal,E+S,"B: grow within slack, H(r)=6.5",30352,4680,0.15419082762256195,0.25672
+EMBER temporal,E+S,"B: grow within slack, best H(r)",30352,5016,0.16526093832366895,0.25336
+EMBER temporal,E+S,"C: fixed below anomaly rule, H(r)=0.0",30352,25947,0.8548695308381655,0.04405
+EMBER temporal,E+S,"C: fixed below anomaly rule, H(r)=6.0",30352,25314,0.8340142329994729,0.05038
+EMBER temporal,E+S,"C: fixed below anomaly rule, H(r)=6.25",30352,25197,0.8301594623089088,0.05155
+EMBER temporal,E+S,"C: fixed below anomaly rule, H(r)=6.5",30352,25183,0.8296982076963627,0.05169
+EMBER temporal,E+S,"C: fixed below anomaly rule, best H(r)",30352,25954,0.8551001581444386,0.04398
+EMBER temporal,E+S,"slack: share of detected with slack>0, median slack/raw",30352,7206,0.23741433842909856,0.0
