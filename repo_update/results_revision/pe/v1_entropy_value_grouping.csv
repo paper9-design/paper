@@ -1,3 +1,0 @@
-data,features,grouping,groups,AUC,TPR@1%FPR,TPR@5%FPR
-PE Section Headers,E,identical vectors grouped,17624,0.761208734877415,0.07330373516069877,0.21038027217450053
-PE Section Headers,E,identical entropy values grouped,17494,0.7552028055628393,0.08585078660360969,0.16554869221117652
