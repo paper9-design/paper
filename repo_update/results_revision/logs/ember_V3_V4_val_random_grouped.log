@@ -1,0 +1,21 @@
+[      3s] EMBER (799920, 24)
+[     67s] V3 EMBER E
+[     77s] V4 EMBER E 0.01
+[    146s] V4 EMBER E 0.05
+[    151s] V3 EMBER S
+[    155s] V3 EMBER E+S
+[    190s] V4 EMBER E+S 0.01
+[    299s] V4 EMBER E+S 0.05
+[    304s] V3 EMBER B+raw+vsize
+[    312s] V4 EMBER B+raw+vsize 0.01
+[    337s] V4 EMBER B+raw+vsize 0.05
+[    341s] V3 EMBER B+raw+vsize (monotone)
+[    341s] V4 EMBER B+raw+vsize (monotone) 0.01
+[    341s] V4 EMBER B+raw+vsize (monotone) 0.05
+[    348s] V3 EMBER E +adv-grow
+[    354s] V4 EMBER E +adv-grow 0.01
+[    362s] V3 EMBER E+S +adv-grow
+[    387s] V4 EMBER E+S +adv-grow 0.01
+[    387s] saved v3_frozen_thresholds.csv
+[    387s] saved v4_padding_frozen.csv
+[    387s] done

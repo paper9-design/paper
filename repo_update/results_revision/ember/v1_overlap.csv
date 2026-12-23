@@ -1,0 +1,9 @@
+data,entropy precision,key,class,files,distinct keys,share of files whose key occurs in another file,share of files whose key occurs in the other class,largest group
+EMBER 2018,full precision,feature vector,malicious,400000,158492,0.6388175,0.1541575,34943
+EMBER 2018,full precision,feature vector,benign,399920,272126,0.3645279055811162,0.1410507101420284,8224
+EMBER 2018,full precision,entropy value,malicious,400000,155352,0.6433275,0.1761075,34943
+EMBER 2018,full precision,entropy value,benign,399920,267899,0.37138427685537106,0.15389077815563112,17354
+EMBER 2018,rounded to 3 decimals,feature vector,malicious,400000,104455,0.7895225,0.16209,34943
+EMBER 2018,rounded to 3 decimals,feature vector,benign,399920,243576,0.4520779155831166,0.1500375075015003,8224
+EMBER 2018,rounded to 3 decimals,entropy value,malicious,400000,6051,0.99968,0.998485,34994
+EMBER 2018,rounded to 3 decimals,entropy value,benign,399920,7443,0.9988897779555911,0.9785932186437287,17354

@@ -1,0 +1,10 @@
+subset,class,files,median entropy,share >= 7.2
+all files,benign,399920,6.266741207896684,0.045781656331266254
+all files,malicious,400000,6.553112536838918,0.2289625
+all files,rank AUC of entropy,799920,0.6407257469525155,
+without the largest malicious group,benign,399920,6.266741207896684,0.045781656331266254
+without the largest malicious group,malicious,365057,6.522738851944007,0.15515933128251205
+without the largest malicious group,rank AUC of entropy,764977,0.6081383043408113,
+without the 7.9-8.0 bin,benign,390437,6.24148756401932,0.022605439545944673
+without the 7.9-8.0 bin,malicious,342257,6.4935813266048665,0.09887891262998273
+without the 7.9-8.0 bin,rank AUC of entropy,732694,0.5971837941327861,

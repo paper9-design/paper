@@ -1,0 +1,5 @@
+data,entropy precision,key,class,files,distinct keys,share of files whose key occurs in another file,share of files whose key occurs in the other class,largest group
+PE Section Headers,full precision,feature vector,malicious,41444,16293,0.6391274973458161,0.03508348614998552,6046
+PE Section Headers,full precision,feature vector,benign,1695,1350,0.22300884955752212,0.20176991150442478,302
+PE Section Headers,full precision,entropy value,malicious,41444,16163,0.6417816813048933,0.03508348614998552,6046
+PE Section Headers,full precision,entropy value,benign,1695,1350,0.22300884955752212,0.20176991150442478,302

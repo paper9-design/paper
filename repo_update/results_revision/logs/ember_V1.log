@@ -1,0 +1,35 @@
+[      3s] EMBER (799920, 24)
+[      4s] saved v1_overlap.csv
+[      4s] 
+         data      entropy precision             key      class   files  distinct keys  share of files whose key occurs in another file  share of files whose key occurs in the other class  largest group
+0  EMBER 2018         full precision  feature vector  malicious  400000         158492                                            0.639                                               0.154          34943
+1  EMBER 2018         full precision  feature vector     benign  399920         272126                                            0.365                                               0.141           8224
+2  EMBER 2018         full precision   entropy value  malicious  400000         155352                                            0.643                                               0.176          34943
+3  EMBER 2018         full precision   entropy value     benign  399920         267899                                            0.371                                               0.154          17354
+4  EMBER 2018  rounded to 3 decimals  feature vector  malicious  400000         104455                                            0.790                                               0.162          34943
+5  EMBER 2018  rounded to 3 decimals  feature vector     benign  399920         243576                                            0.452                                               0.150           8224
+6  EMBER 2018  rounded to 3 decimals   entropy value  malicious  400000           6051                                            1.000                                               0.998          34994
+7  EMBER 2018  rounded to 3 decimals   entropy value     benign  399920           7443                                            0.999                                               0.979          17354
+[     72s] V1 E grouping EMBER 2018 identical vectors grouped
+[    141s] V1 E grouping EMBER 2018 identical entropy values grouped
+[    141s] saved v1_entropy_value_grouping.csv
+[    141s] 
+         data features                          grouping  groups    AUC  TPR@1%FPR  TPR@5%FPR
+0  EMBER 2018        E         identical vectors grouped  331819  0.696      0.053      0.221
+1  EMBER 2018        E  identical entropy values grouped  326552  0.668      0.046      0.254
+[    142s] saved v1_ember_spike_medians.csv
+[    142s] 
+                                subset                class   files  median entropy  share >= 7.2
+0                            all files               benign  399920          6.2667        0.0458
+1                            all files            malicious  400000          6.5531        0.2290
+2                            all files  rank AUC of entropy  799920          0.6407           NaN
+3  without the largest malicious group               benign  399920          6.2667        0.0458
+4  without the largest malicious group            malicious  365057          6.5227        0.1552
+5  without the largest malicious group  rank AUC of entropy  764977          0.6081           NaN
+6              without the 7.9-8.0 bin               benign  390437          6.2415        0.0226
+7              without the 7.9-8.0 bin            malicious  342257          6.4936        0.0989
+8              without the 7.9-8.0 bin  rank AUC of entropy  732694          0.5972           NaN
+[    142s] 7.9-8.0 malicious files: 57743 in largest group: 34943 families: {'xtrat': 34921, 'high': 3068, 'sality': 2712, 'emotet': 1500, 'zbot': 1269}
+[    198s] V2 EMBER 2018 file-weighted DT E 0.669
+[    259s] V2 EMBER 2018 file-weighted DT S 0.579
+[    316s] V2 EMBER 2018 file-weighted DT E+S 0.655
